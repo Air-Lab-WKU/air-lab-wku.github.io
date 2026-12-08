@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:16:08+00:00",
+  "last_updated": "2026-12-08T02:41:41+00:00",
   "entries": [
     {
       "title": "AI For Land Systems: Advances In Machine Learning For Land Modeling And Prediction",
@@ -101,7 +101,7 @@
       "title": "AFDBench: A Reasoning-First AI Scientist for NationalWeather Service Forecast Discussions",
       "year": "2026",
       "citation": "arXiv preprint arXiv:2608.24954, 2026",
-      "num_citations": 1,
+      "num_citations": 2,
       "badge": "Preprint",
       "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:Wq2b2clWBLsC"
     },

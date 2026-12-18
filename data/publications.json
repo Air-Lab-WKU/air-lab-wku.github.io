@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T02:41:41+00:00",
+  "last_updated": "2026-12-18T17:55:48+00:00",
   "entries": [
     {
       "title": "AI For Land Systems: Advances In Machine Learning For Land Modeling And Prediction",
@@ -48,6 +48,22 @@
       "num_citations": 0,
       "badge": "Journal",
       "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:-uzm3Y7AvW0C"
+    },
+    {
+      "title": "Towards Global 1km, 1hr Precipitation Data with Diffusion-Based Data",
+      "year": "2026",
+      "citation": "arXiv preprint arXiv:2612.14729, 2026",
+      "num_citations": 0,
+      "badge": "Preprint",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:dAp6zn-oMfAC"
+    },
+    {
+      "title": "NDUI+: A fused DMSP\u2013VIIRS global normalized difference urban index dataset for annual 30 m urban monitoring",
+      "year": "2026",
+      "citation": "Machine Learning: Earth, 2026",
+      "num_citations": 0,
+      "badge": "Journal",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:jmjb1lOE9QIC"
     },
     {
       "title": "Temporal and spatial changes in the risk of concurrent low cassava yield and wet conditions across Nigeria under global warming",
@@ -104,22 +120,6 @@
       "num_citations": 2,
       "badge": "Preprint",
       "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:Wq2b2clWBLsC"
-    },
-    {
-      "title": "Harnessing Land\u2013Atmosphere Interactions to Enhance Subseasonal-to-Seasonal Predictability",
-      "year": "2026",
-      "citation": "Bulletin of the American Meteorological Society 107 (8), E1854-E1861, 2026",
-      "num_citations": 1,
-      "badge": "Journal",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:_OXeSy2IsFwC"
-    },
-    {
-      "title": "Evaluating the Fidelity of GraphCast AI Forecasts for the Indian Summer Monsoon: A Climatological Assessment Against ERA-5 Reanalysis and IMERG Observations",
-      "year": "2026",
-      "citation": "arXiv preprint arXiv:2607.11905, 2026",
-      "num_citations": 0,
-      "badge": "Preprint",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&citation_for_view=4F4aasoAAAAJ:27LrP4qxOz0C"
     }
   ]
 }
